@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-03T19:34:21+10:00",
-  "as_of_label": "3 Dec 2026",
+  "last_updated": "2026-12-05T02:31:27+10:00",
+  "as_of_label": "5 Dec 2026",
   "feed_label": "refresh: HS_ICP_LIVE, REPLY_LIVE, GA4_LIVE, LINKEDIN_MANUAL",
   "source_status": {
     "hubspot_icp": {
       "status": "fresh",
-      "last_success": "2026-12-03T19:34:14+10:00"
+      "last_success": "2026-12-05T02:31:19+10:00"
     },
     "reply_io": {
       "status": "fresh",
-      "last_success": "2026-12-03T19:34:15+10:00"
+      "last_success": "2026-12-05T02:31:20+10:00"
     },
     "ga4": {
       "status": "fresh",
-      "last_success": "2026-12-03T19:34:18+10:00"
+      "last_success": "2026-12-05T02:31:23+10:00"
     },
     "linkedin": {
       "status": "fresh",
-      "last_success": "2026-12-03T19:34:21+10:00"
+      "last_success": "2026-12-05T02:31:27+10:00"
     }
   },
   "icp": {
@@ -30,12 +30,12 @@
       "borderline_pct": 24.4,
       "high_value_20p": 828,
       "high_value_pct": 17.6,
-      "ceo_contacts": 4042,
+      "ceo_contacts": 4071,
       "ceo_1st": 829,
-      "ceo_1st_pct": 20.5,
-      "cro_contacts": 2089,
+      "ceo_1st_pct": 20.4,
+      "cro_contacts": 2259,
       "cro_1st": 449,
-      "cro_1st_pct": 21.5
+      "cro_1st_pct": 19.9
     },
     "hubspot": {
       "total": 1901,
@@ -46,12 +46,12 @@
       "high_value_20p": 272,
       "hv_20_49": 183,
       "hv_50p": 89,
-      "ceo_contacts": 1769,
+      "ceo_contacts": 1798,
       "ceo_1st": 415,
-      "ceo_1st_pct": 23.5,
-      "cro_contacts": 1069,
+      "ceo_1st_pct": 23.1,
+      "cro_contacts": 1239,
       "cro_1st": 286,
-      "cro_1st_pct": 26.8
+      "cro_1st_pct": 23.1
     },
     "non_hubspot": {
       "total": 2811,
@@ -122,8 +122,8 @@
       "finished": 0,
       "connected": 0,
       "connections_sent": 343,
-      "connection_requests_accepted": 118,
-      "connection_rate": 34.4,
+      "connection_requests_accepted": 119,
+      "connection_rate": 34.69,
       "daily_send_rate": 0.0,
       "runway_days": null
     },
@@ -167,30 +167,30 @@
     "source": "carry_forward"
   },
   "funnel": {
-    "icp_contacts": 6131,
+    "icp_contacts": 6330,
     "enrolled": 4773,
-    "enrolled_pct_of_icp": 77.9,
+    "enrolled_pct_of_icp": 75.4,
     "invite_sent": 2382,
     "invite_sent_pct_of_enrolled": 49.9,
     "connected": 1278,
     "connected_pct_of_invited": 53.7,
     "track_a": {
       "label": "Coverage (ICP contacts -> connected, incl. pre-existing)",
-      "icp_contacts": 6131,
+      "icp_contacts": 6330,
       "connected": 1278,
-      "connected_pct_of_icp": 20.8,
-      "pre_existing_connected": 729,
-      "outreach_connected": 549
+      "connected_pct_of_icp": 20.2,
+      "pre_existing_connected": 728,
+      "outreach_connected": 550
     },
     "track_b": {
       "label": "Outreach conversion (enrolled -> invited -> connected -> intake -> deal)",
       "enrolled": 4773,
       "invited": 2382,
       "invited_pct_of_enrolled": 49.9,
-      "connected_via_outreach": 549,
-      "connected_pct_of_invited": 23.0,
-      "intake": 5,
-      "intake_pct_of_connected": 0.9,
+      "connected_via_outreach": 550,
+      "connected_pct_of_invited": 23.1,
+      "intake": 6,
+      "intake_pct_of_connected": 1.1,
       "deal": 0
     },
     "targets": {
@@ -199,12 +199,12 @@
     }
   },
   "funnel_ext": {
-    "icp_contacts": 6131,
+    "icp_contacts": 6330,
     "invites_sent": 2382,
-    "connections_accepted": 549,
+    "connections_accepted": 550,
     "first_connections_total": 1278,
-    "already_connected": 729,
-    "no_li_profile": 3020,
+    "already_connected": 728,
+    "no_li_profile": 3220,
     "added_to_sequence": 4773,
     "first_connections_weekly": [
       {
@@ -317,10 +317,10 @@
       }
     ],
     "uninvited_breakdown": {
-      "already_connected": 729,
+      "already_connected": 728,
       "routed_other_sequence": 1183,
-      "connect_invite_queued": 520,
-      "not_yet_enrolled": 1317
+      "connect_invite_queued": 521,
+      "not_yet_enrolled": 1516
     },
     "no_li_profile_raw": 5
   },
@@ -329,7 +329,7 @@
       {
         "key": "2792549842",
         "label": "\ud83d\udd35 Soft Enquiries",
-        "deals": 3
+        "deals": 2
       },
       {
         "key": "2792549843",
@@ -344,7 +344,7 @@
       {
         "key": "2792549845",
         "label": "\ud83d\udfe0 Passed Baseline - Awaiting Intake Call Booking",
-        "deals": 6
+        "deals": 10
       },
       {
         "key": "2846887383",
@@ -354,7 +354,7 @@
       {
         "key": "2792549846",
         "label": "\ud83d\udfe3 Intake Call Booked",
-        "deals": 4
+        "deals": 5
       },
       {
         "key": "2792549848",
@@ -407,23 +407,15 @@
         "deals": 0
       }
     ],
-    "note": "HubSpot pipeline 1663910348 (Beta Pilot). ZTEST records excluded. 14 live deal(s)."
+    "note": "HubSpot pipeline 1663910348 (Beta Pilot). ZTEST records excluded. 18 live deal(s)."
   },
   "ga4": {
     "status": "live",
     "setup_note": "GA4 property 536587504, last 7 days (incl. today)",
-    "sessions": 121,
-    "users": 109,
-    "engaged_pct": 28.1,
+    "sessions": 129,
+    "users": 117,
+    "engaged_pct": 31.8,
     "daily": [
-      {
-        "date": "2026-11-26",
-        "sessions": 10
-      },
-      {
-        "date": "2026-11-27",
-        "sessions": 8
-      },
       {
         "date": "2026-11-28",
         "sessions": 18
@@ -443,6 +435,14 @@
       {
         "date": "2026-12-02",
         "sessions": 19
+      },
+      {
+        "date": "2026-12-03",
+        "sessions": 16
+      },
+      {
+        "date": "2026-12-04",
+        "sessions": 10
       }
     ],
     "intake": 0,
@@ -474,12 +474,12 @@
           4712
         ],
         "have_ceo": [
-          736,
+          752,
           541,
           8,
           426,
           1211,
-          2922
+          2938
         ],
         "ceo_1st": [
           212,
@@ -490,12 +490,12 @@
           739
         ],
         "have_sl": [
-          427,
+          471,
           296,
           4,
           186,
           474,
-          1387
+          1431
         ],
         "sl_1st": [
           126,
@@ -506,12 +506,12 @@
           381
         ],
         "have_either": [
-          893,
+          915,
           664,
           10,
           516,
           1515,
-          3598
+          3620
         ],
         "either_1st": [
           287,
@@ -766,19 +766,19 @@
           4712
         ],
         "have_ceo": [
-          694,
-          437,
-          267,
+          699,
+          441,
+          268,
           268,
           143,
           110,
-          120,
-          101,
-          96,
+          122,
+          102,
+          97,
           54,
           57,
-          575,
-          2922
+          577,
+          2938
         ],
         "ceo_1st": [
           233,
@@ -796,19 +796,19 @@
           739
         ],
         "have_sl": [
-          385,
-          148,
-          185,
+          400,
+          152,
+          188,
           197,
           24,
-          51,
-          32,
+          54,
+          33,
           39,
-          25,
-          49,
+          26,
+          54,
           11,
-          241,
-          1387
+          253,
+          1431
         ],
         "sl_1st": [
           161,
@@ -826,19 +826,19 @@
           381
         ],
         "have_either": [
-          842,
-          495,
-          386,
+          848,
+          499,
+          387,
           398,
           154,
           134,
-          134,
+          137,
           126,
           103,
-          80,
+          82,
           63,
-          683,
-          3598
+          689,
+          3620
         ],
         "either_1st": [
           338,
@@ -890,19 +890,19 @@
           1901
         ],
         "have_ceo": [
-          409,
-          147,
-          48,
+          414,
+          151,
+          49,
           96,
           39,
           30,
-          54,
-          28,
-          60,
+          56,
+          29,
+          61,
           43,
           17,
-          287,
-          1258
+          289,
+          1274
         ],
         "ceo_1st": [
           150,
@@ -920,19 +920,19 @@
           368
         ],
         "have_sl": [
-          250,
-          60,
-          41,
+          265,
+          64,
+          44,
           77,
           9,
-          17,
-          12,
+          20,
+          13,
           14,
-          24,
-          46,
+          25,
+          51,
           7,
-          149,
-          706
+          161,
+          750
         ],
         "sl_1st": [
           122,
@@ -950,19 +950,19 @@
           237
         ],
         "have_either": [
-          487,
-          165,
-          71,
+          493,
+          169,
+          72,
           136,
           41,
           37,
-          60,
+          63,
           37,
           67,
-          67,
+          69,
           20,
-          345,
-          1533
+          351,
+          1555
         ],
         "either_1st": [
           230,
@@ -1002,13 +1002,13 @@
           4712
         ],
         "have_ceo": [
-          250,
-          444,
-          1069,
-          635,
-          337,
+          253,
+          447,
+          1073,
+          638,
+          340,
           187,
-          2922
+          2938
         ],
         "ceo_1st": [
           61,
@@ -1020,13 +1020,13 @@
           739
         ],
         "have_sl": [
-          92,
-          164,
-          460,
-          359,
-          215,
+          100,
+          170,
+          479,
+          369,
+          216,
           97,
-          1387
+          1431
         ],
         "sl_1st": [
           18,
@@ -1038,13 +1038,13 @@
           381
         ],
         "have_either": [
-          297,
-          516,
-          1306,
-          808,
+          300,
+          520,
+          1318,
+          811,
           435,
           236,
-          3598
+          3620
         ],
         "either_1st": [
           74,
@@ -1078,13 +1078,13 @@
           1901
         ],
         "have_ceo": [
-          200,
-          201,
-          434,
-          230,
-          127,
+          203,
+          204,
+          438,
+          233,
+          130,
           66,
-          1258
+          1274
         ],
         "ceo_1st": [
           46,
@@ -1096,13 +1096,13 @@
           368
         ],
         "have_sl": [
-          76,
-          91,
-          235,
-          174,
-          92,
+          84,
+          97,
+          254,
+          184,
+          93,
           38,
-          706
+          750
         ],
         "sl_1st": [
           15,
@@ -1114,13 +1114,13 @@
           237
         ],
         "have_either": [
-          236,
-          237,
-          525,
-          300,
+          239,
+          241,
+          537,
+          303,
           159,
           76,
-          1533
+          1555
         ],
         "either_1st": [
           56,
@@ -1148,10 +1148,10 @@
           4712
         ],
         "have_ceo": [
-          1704,
-          524,
-          694,
-          2922
+          1711,
+          527,
+          700,
+          2938
         ],
         "ceo_1st": [
           429,
@@ -1160,10 +1160,10 @@
           739
         ],
         "have_sl": [
-          819,
-          312,
-          256,
-          1387
+          848,
+          313,
+          270,
+          1431
         ],
         "sl_1st": [
           227,
@@ -1172,10 +1172,10 @@
           381
         ],
         "have_either": [
-          2114,
+          2129,
           671,
-          813,
-          3598
+          820,
+          3620
         ],
         "either_1st": [
           591,
@@ -1191,7 +1191,7 @@
       "rows": [
         {
           "label": "3",
-          "cesl_pct": 73,
+          "cesl_pct": 74,
           "fields": [
             100,
             100,
@@ -1213,7 +1213,7 @@
         },
         {
           "label": "5-9",
-          "cesl_pct": 76,
+          "cesl_pct": 77,
           "fields": [
             100,
             100,
@@ -1257,7 +1257,7 @@
         }
       ],
       "all": {
-        "cesl_pct": 76,
+        "cesl_pct": 77,
         "fields": [
           100,
           100,
@@ -1282,7 +1282,7 @@
         },
         {
           "label": "Marketing",
-          "cesl_pct": 75,
+          "cesl_pct": 76,
           "fields": [
             100,
             100,
@@ -1337,7 +1337,7 @@
         },
         {
           "label": "Consulting",
-          "cesl_pct": 78,
+          "cesl_pct": 80,
           "fields": [
             100,
             99,
@@ -1370,7 +1370,7 @@
         },
         {
           "label": "Machinery",
-          "cesl_pct": 76,
+          "cesl_pct": 78,
           "fields": [
             100,
             100,
@@ -1392,7 +1392,7 @@
         },
         {
           "label": "Other",
-          "cesl_pct": 74,
+          "cesl_pct": 75,
           "fields": [
             100,
             100,
@@ -1403,7 +1403,7 @@
         }
       ],
       "all": {
-        "cesl_pct": 76,
+        "cesl_pct": 77,
         "fields": [
           100,
           100,
@@ -1417,7 +1417,7 @@
       "rows": [
         {
           "label": "HubSpot",
-          "cesl_pct": 82,
+          "cesl_pct": 84,
           "fields": [
             100,
             100,
@@ -1472,7 +1472,7 @@
         }
       ],
       "all": {
-        "cesl_pct": 76,
+        "cesl_pct": 77,
         "fields": [
           100,
           100,
