@@ -1,32 +1,32 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-07T02:41:46+10:00",
-  "as_of_label": "7 Dec 2026",
+  "last_updated": "2026-12-08T07:09:15+10:00",
+  "as_of_label": "8 Dec 2026",
   "feed_label": "refresh: HS_ICP_LIVE, REPLY_LIVE, GA4_LIVE, LINKEDIN_MANUAL",
   "source_status": {
     "hubspot_icp": {
       "status": "fresh",
-      "last_success": "2026-12-07T02:41:36+10:00"
+      "last_success": "2026-12-08T07:09:07+10:00"
     },
     "reply_io": {
       "status": "fresh",
-      "last_success": "2026-12-07T02:41:38+10:00"
+      "last_success": "2026-12-08T07:09:08+10:00"
     },
     "ga4": {
       "status": "fresh",
-      "last_success": "2026-12-07T02:41:43+10:00"
+      "last_success": "2026-12-08T07:09:12+10:00"
     },
     "linkedin": {
       "status": "fresh",
-      "last_success": "2026-12-07T02:41:46+10:00"
+      "last_success": "2026-12-08T07:09:15+10:00"
     }
   },
   "icp": {
     "combined": {
-      "total": 4712,
+      "total": 4713,
       "core_5_19": 2734,
       "core_pct": 58.0,
-      "borderline_3_4": 1150,
+      "borderline_3_4": 1151,
       "borderline_pct": 24.4,
       "high_value_20p": 828,
       "high_value_pct": 17.6,
@@ -34,8 +34,8 @@
       "ceo_1st": 829,
       "ceo_1st_pct": 20.3,
       "cro_contacts": 2260,
-      "cro_1st": 450,
-      "cro_1st_pct": 19.9
+      "cro_1st": 453,
+      "cro_1st_pct": 20.0
     },
     "hubspot": {
       "total": 1901,
@@ -50,14 +50,14 @@
       "ceo_1st": 415,
       "ceo_1st_pct": 23.0,
       "cro_contacts": 1239,
-      "cro_1st": 286,
-      "cro_1st_pct": 23.1
+      "cro_1st": 287,
+      "cro_1st_pct": 23.2
     },
     "non_hubspot": {
-      "total": 2811,
+      "total": 2812,
       "core_5_19": 1727,
       "core_pct": 61.4,
-      "borderline_3_4": 528,
+      "borderline_3_4": 529,
       "borderline_pct": 18.8,
       "high_value_20p": 556,
       "hv_20_49": 358,
@@ -66,8 +66,8 @@
       "ceo_1st": 414,
       "ceo_1st_pct": 18.2,
       "cro_contacts": 1021,
-      "cro_1st": 164,
-      "cro_1st_pct": 16.1
+      "cro_1st": 166,
+      "cro_1st_pct": 16.3
     }
   },
   "bands": {
@@ -89,7 +89,7 @@
     ],
     "non_hubspot": [
       97,
-      431,
+      432,
       1076,
       651,
       358,
@@ -122,8 +122,8 @@
       "finished": 0,
       "connected": 0,
       "connections_sent": 343,
-      "connection_requests_accepted": 119,
-      "connection_rate": 34.69,
+      "connection_requests_accepted": 120,
+      "connection_rate": 34.99,
       "daily_send_rate": 0.0,
       "runway_days": null
     },
@@ -152,8 +152,8 @@
       "finished": 0,
       "connected": 0,
       "connections_sent": 341,
-      "connection_requests_accepted": 77,
-      "connection_rate": 22.58,
+      "connection_requests_accepted": 78,
+      "connection_rate": 22.87,
       "daily_send_rate": 0.0,
       "runway_days": null
     }
@@ -172,26 +172,26 @@
     "enrolled_pct_of_icp": 75.3,
     "invite_sent": 2382,
     "invite_sent_pct_of_enrolled": 49.9,
-    "connected": 1279,
-    "connected_pct_of_invited": 53.7,
+    "connected": 1282,
+    "connected_pct_of_invited": 53.8,
     "track_a": {
       "label": "Coverage (ICP contacts -> connected, incl. pre-existing)",
       "icp_contacts": 6335,
-      "connected": 1279,
+      "connected": 1282,
       "connected_pct_of_icp": 20.2,
-      "pre_existing_connected": 729,
-      "outreach_connected": 550
+      "pre_existing_connected": 730,
+      "outreach_connected": 552
     },
     "track_b": {
       "label": "Outreach conversion (enrolled -> invited -> connected -> intake -> deal)",
       "enrolled": 4773,
       "invited": 2382,
       "invited_pct_of_enrolled": 49.9,
-      "connected_via_outreach": 550,
-      "connected_pct_of_invited": 23.1,
+      "connected_via_outreach": 552,
+      "connected_pct_of_invited": 23.2,
       "intake": 6,
       "intake_pct_of_connected": 1.1,
-      "deal": 0
+      "deal": 1
     },
     "targets": {
       "connected": 1000,
@@ -201,10 +201,10 @@
   "funnel_ext": {
     "icp_contacts": 6335,
     "invites_sent": 2382,
-    "connections_accepted": 550,
-    "first_connections_total": 1279,
-    "already_connected": 729,
-    "no_li_profile": 3224,
+    "connections_accepted": 552,
+    "first_connections_total": 1282,
+    "already_connected": 730,
+    "no_li_profile": 3223,
     "added_to_sequence": 4773,
     "first_connections_weekly": [
       {
@@ -313,12 +313,12 @@
       },
       {
         "w": "2026-12-07",
-        "v": 1279
+        "v": 1282
       }
     ],
     "uninvited_breakdown": {
-      "already_connected": 729,
-      "routed_other_sequence": 1183,
+      "already_connected": 730,
+      "routed_other_sequence": 1182,
       "connect_invite_queued": 521,
       "not_yet_enrolled": 1520
     },
@@ -329,7 +329,7 @@
       {
         "key": "2792549842",
         "label": "\ud83d\udd35 Soft Enquiries",
-        "deals": 2
+        "deals": 9
       },
       {
         "key": "2792549843",
@@ -354,7 +354,7 @@
       {
         "key": "2792549846",
         "label": "\ud83d\udfe3 Intake Call Booked",
-        "deals": 5
+        "deals": 4
       },
       {
         "key": "2792549848",
@@ -379,7 +379,7 @@
       {
         "key": "2792549850",
         "label": "\u2705 Accepted To Beta \u2014 Awaiting Onboarding Call",
-        "deals": 0
+        "deals": 1
       },
       {
         "key": "2852054505",
@@ -407,19 +407,15 @@
         "deals": 0
       }
     ],
-    "note": "HubSpot pipeline 1663910348 (Beta Pilot). ZTEST records excluded. 18 live deal(s)."
+    "note": "HubSpot pipeline 1663910348 (Beta Pilot). ZTEST records excluded. 25 live deal(s)."
   },
   "ga4": {
     "status": "live",
     "setup_note": "GA4 property 536587504, last 7 days (incl. today)",
-    "sessions": 126,
-    "users": 117,
-    "engaged_pct": 37.3,
+    "sessions": 124,
+    "users": 116,
+    "engaged_pct": 35.5,
     "daily": [
-      {
-        "date": "2026-11-30",
-        "sessions": 18
-      },
       {
         "date": "2026-12-01",
         "sessions": 39
@@ -443,6 +439,10 @@
       {
         "date": "2026-12-06",
         "sessions": 13
+      },
+      {
+        "date": "2026-12-07",
+        "sessions": 16
       }
     ],
     "intake": 0,
@@ -470,8 +470,8 @@
           859,
           12,
           641,
-          2108,
-          4712
+          2109,
+          4713
         ],
         "have_ceo": [
           752,
@@ -498,12 +498,12 @@
           1432
         ],
         "sl_1st": [
-          126,
+          127,
           119,
           2,
           42,
-          93,
-          382
+          95,
+          385
         ],
         "have_either": [
           915,
@@ -514,12 +514,12 @@
           3620
         ],
         "either_1st": [
-          287,
+          288,
           238,
           2,
           134,
-          347,
-          1008
+          349,
+          1011
         ]
       }
     },
@@ -555,8 +555,8 @@
           79,
           1,
           98,
-          357,
-          742
+          358,
+          743
         ],
         [
           371,
@@ -595,8 +595,8 @@
           859,
           12,
           641,
-          2108,
-          4712
+          2109,
+          4713
         ]
       ]
     },
@@ -648,13 +648,13 @@
           61,
           34,
           34,
-          30,
+          31,
           29,
           12,
           16,
           15,
           128,
-          742
+          743
         ],
         [
           398,
@@ -723,13 +723,13 @@
           479,
           221,
           218,
-          171,
+          172,
           147,
           128,
           105,
           89,
           921,
-          4712
+          4713
         ]
       ]
     },
@@ -757,13 +757,13 @@
           479,
           221,
           218,
-          171,
+          172,
           147,
           128,
           105,
           89,
           921,
-          4712
+          4713
         ],
         "have_ceo": [
           701,
@@ -812,8 +812,8 @@
         ],
         "sl_1st": [
           161,
-          51,
-          33,
+          52,
+          34,
           24,
           8,
           10,
@@ -822,8 +822,8 @@
           7,
           4,
           6,
-          58,
-          382
+          59,
+          385
         ],
         "have_either": [
           848,
@@ -842,8 +842,8 @@
         ],
         "either_1st": [
           338,
-          166,
-          58,
+          167,
+          59,
           57,
           46,
           22,
@@ -852,8 +852,8 @@
           28,
           17,
           21,
-          175,
-          1008
+          176,
+          1011
         ]
       }
     },
@@ -946,8 +946,8 @@
           7,
           2,
           4,
-          38,
-          237
+          39,
+          238
         ],
         "have_either": [
           493,
@@ -976,8 +976,8 @@
           18,
           13,
           10,
-          94,
-          523
+          95,
+          524
         ]
       }
     },
@@ -994,12 +994,12 @@
       "rows": {
         "accounts": [
           408,
-          742,
+          743,
           1718,
           1016,
           541,
           287,
-          4712
+          4713
         ],
         "have_ceo": [
           253,
@@ -1032,10 +1032,10 @@
           18,
           40,
           112,
-          115,
+          117,
           64,
-          33,
-          382
+          34,
+          385
         ],
         "have_either": [
           300,
@@ -1050,10 +1050,10 @@
           74,
           141,
           341,
-          250,
+          252,
           125,
-          77,
-          1008
+          78,
+          1011
         ]
       }
     },
@@ -1108,10 +1108,10 @@
           15,
           25,
           77,
-          65,
+          66,
           35,
           20,
-          237
+          238
         ],
         "have_either": [
           239,
@@ -1126,10 +1126,10 @@
           56,
           80,
           182,
-          116,
+          117,
           55,
           34,
-          523
+          524
         ]
       }
     },
@@ -1144,8 +1144,8 @@
         "accounts": [
           2734,
           828,
-          1150,
-          4712
+          1151,
+          4713
         ],
         "have_ceo": [
           1712,
@@ -1166,10 +1166,10 @@
           1432
         ],
         "sl_1st": [
-          227,
-          97,
+          229,
+          98,
           58,
-          382
+          385
         ],
         "have_either": [
           2129,
@@ -1178,10 +1178,10 @@
           3620
         ],
         "either_1st": [
-          591,
-          202,
+          593,
+          203,
           215,
-          1008
+          1011
         ]
       }
     }
