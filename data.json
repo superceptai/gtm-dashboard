@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-08T07:09:15+10:00",
-  "as_of_label": "8 Dec 2026",
+  "last_updated": "2026-12-09T05:53:08+10:00",
+  "as_of_label": "9 Dec 2026",
   "feed_label": "refresh: HS_ICP_LIVE, REPLY_LIVE, GA4_LIVE, LINKEDIN_MANUAL",
   "source_status": {
     "hubspot_icp": {
       "status": "fresh",
-      "last_success": "2026-12-08T07:09:07+10:00"
+      "last_success": "2026-12-09T05:53:00+10:00"
     },
     "reply_io": {
       "status": "fresh",
-      "last_success": "2026-12-08T07:09:08+10:00"
+      "last_success": "2026-12-09T05:53:01+10:00"
     },
     "ga4": {
       "status": "fresh",
-      "last_success": "2026-12-08T07:09:12+10:00"
+      "last_success": "2026-12-09T05:53:05+10:00"
     },
     "linkedin": {
       "status": "fresh",
-      "last_success": "2026-12-08T07:09:15+10:00"
+      "last_success": "2026-12-09T05:53:08+10:00"
     }
   },
   "icp": {
@@ -33,9 +33,9 @@
       "ceo_contacts": 4075,
       "ceo_1st": 829,
       "ceo_1st_pct": 20.3,
-      "cro_contacts": 2260,
+      "cro_contacts": 2259,
       "cro_1st": 453,
-      "cro_1st_pct": 20.0
+      "cro_1st_pct": 20.1
     },
     "hubspot": {
       "total": 1901,
@@ -49,7 +49,7 @@
       "ceo_contacts": 1802,
       "ceo_1st": 415,
       "ceo_1st_pct": 23.0,
-      "cro_contacts": 1239,
+      "cro_contacts": 1238,
       "cro_1st": 287,
       "cro_1st_pct": 23.2
     },
@@ -167,8 +167,8 @@
     "source": "carry_forward"
   },
   "funnel": {
-    "icp_contacts": 6335,
-    "enrolled": 4773,
+    "icp_contacts": 6334,
+    "enrolled": 4772,
     "enrolled_pct_of_icp": 75.3,
     "invite_sent": 2382,
     "invite_sent_pct_of_enrolled": 49.9,
@@ -176,7 +176,7 @@
     "connected_pct_of_invited": 53.8,
     "track_a": {
       "label": "Coverage (ICP contacts -> connected, incl. pre-existing)",
-      "icp_contacts": 6335,
+      "icp_contacts": 6334,
       "connected": 1282,
       "connected_pct_of_icp": 20.2,
       "pre_existing_connected": 730,
@@ -184,13 +184,13 @@
     },
     "track_b": {
       "label": "Outreach conversion (enrolled -> invited -> connected -> intake -> deal)",
-      "enrolled": 4773,
+      "enrolled": 4772,
       "invited": 2382,
       "invited_pct_of_enrolled": 49.9,
       "connected_via_outreach": 552,
       "connected_pct_of_invited": 23.2,
-      "intake": 6,
-      "intake_pct_of_connected": 1.1,
+      "intake": 5,
+      "intake_pct_of_connected": 0.9,
       "deal": 1
     },
     "targets": {
@@ -199,13 +199,13 @@
     }
   },
   "funnel_ext": {
-    "icp_contacts": 6335,
+    "icp_contacts": 6334,
     "invites_sent": 2382,
     "connections_accepted": 552,
     "first_connections_total": 1282,
     "already_connected": 730,
-    "no_li_profile": 3223,
-    "added_to_sequence": 4773,
+    "no_li_profile": 3222,
+    "added_to_sequence": 4772,
     "first_connections_weekly": [
       {
         "w": "2026-06-08",
@@ -318,7 +318,7 @@
     ],
     "uninvited_breakdown": {
       "already_connected": 730,
-      "routed_other_sequence": 1182,
+      "routed_other_sequence": 1181,
       "connect_invite_queued": 521,
       "not_yet_enrolled": 1520
     },
@@ -329,7 +329,7 @@
       {
         "key": "2792549842",
         "label": "\ud83d\udd35 Soft Enquiries",
-        "deals": 9
+        "deals": 12
       },
       {
         "key": "2792549843",
@@ -344,7 +344,7 @@
       {
         "key": "2792549845",
         "label": "\ud83d\udfe0 Passed Baseline - Awaiting Intake Call Booking",
-        "deals": 10
+        "deals": 6
       },
       {
         "key": "2846887383",
@@ -354,7 +354,7 @@
       {
         "key": "2792549846",
         "label": "\ud83d\udfe3 Intake Call Booked",
-        "deals": 4
+        "deals": 3
       },
       {
         "key": "2792549848",
@@ -407,19 +407,15 @@
         "deals": 0
       }
     ],
-    "note": "HubSpot pipeline 1663910348 (Beta Pilot). ZTEST records excluded. 25 live deal(s)."
+    "note": "HubSpot pipeline 1663910348 (Beta Pilot). ZTEST records excluded. 23 live deal(s)."
   },
   "ga4": {
     "status": "live",
     "setup_note": "GA4 property 536587504, last 7 days (incl. today)",
-    "sessions": 124,
-    "users": 116,
-    "engaged_pct": 35.5,
+    "sessions": 104,
+    "users": 99,
+    "engaged_pct": 37.5,
     "daily": [
-      {
-        "date": "2026-12-01",
-        "sessions": 39
-      },
       {
         "date": "2026-12-02",
         "sessions": 19
@@ -443,6 +439,10 @@
       {
         "date": "2026-12-07",
         "sessions": 16
+      },
+      {
+        "date": "2026-12-08",
+        "sessions": 19
       }
     ],
     "intake": 0,
@@ -490,35 +490,35 @@
           739
         ],
         "have_sl": [
-          471,
-          296,
+          470,
+          295,
           4,
           186,
-          475,
-          1432
+          476,
+          1431
         ],
         "sl_1st": [
           127,
-          119,
+          118,
           2,
           42,
-          95,
+          96,
           385
         ],
         "have_either": [
           915,
-          664,
+          663,
           10,
           516,
-          1515,
+          1516,
           3620
         ],
         "either_1st": [
           288,
-          238,
+          237,
           2,
           134,
-          349,
+          350,
           1011
         ]
       }
@@ -807,11 +807,11 @@
           26,
           55,
           11,
-          253,
-          1432
+          252,
+          1431
         ],
         "sl_1st": [
-          161,
+          162,
           52,
           34,
           24,
@@ -822,11 +822,11 @@
           7,
           4,
           6,
-          59,
+          58,
           385
         ],
         "have_either": [
-          848,
+          849,
           499,
           387,
           398,
@@ -837,11 +837,11 @@
           103,
           82,
           63,
-          689,
+          688,
           3620
         ],
         "either_1st": [
-          338,
+          339,
           167,
           59,
           57,
@@ -852,7 +852,7 @@
           28,
           17,
           21,
-          176,
+          175,
           1011
         ]
       }
@@ -920,7 +920,7 @@
           368
         ],
         "have_sl": [
-          265,
+          264,
           64,
           44,
           77,
@@ -931,8 +931,8 @@
           25,
           51,
           7,
-          161,
-          750
+          160,
+          748
         ],
         "sl_1st": [
           122,
@@ -946,8 +946,8 @@
           7,
           2,
           4,
-          39,
-          238
+          38,
+          237
         ],
         "have_either": [
           493,
@@ -961,8 +961,8 @@
           67,
           69,
           20,
-          351,
-          1555
+          350,
+          1554
         ],
         "either_1st": [
           230,
@@ -976,8 +976,8 @@
           18,
           13,
           10,
-          95,
-          524
+          94,
+          523
         ]
       }
     },
@@ -1022,11 +1022,11 @@
         "have_sl": [
           100,
           170,
-          480,
+          479,
           369,
           216,
           97,
-          1432
+          1431
         ],
         "sl_1st": [
           18,
@@ -1098,11 +1098,11 @@
         "have_sl": [
           84,
           97,
-          254,
+          253,
           184,
           93,
-          38,
-          750
+          37,
+          748
         ],
         "sl_1st": [
           15,
@@ -1110,8 +1110,8 @@
           77,
           66,
           35,
-          20,
-          238
+          19,
+          237
         ],
         "have_either": [
           239,
@@ -1119,8 +1119,8 @@
           537,
           303,
           159,
-          76,
-          1555
+          75,
+          1554
         ],
         "either_1st": [
           56,
@@ -1128,8 +1128,8 @@
           182,
           117,
           55,
-          34,
-          524
+          33,
+          523
         ]
       }
     },
@@ -1160,10 +1160,10 @@
           739
         ],
         "have_sl": [
-          849,
+          848,
           313,
           270,
-          1432
+          1431
         ],
         "sl_1st": [
           229,
