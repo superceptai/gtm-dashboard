@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-10T08:54:05+10:00",
-  "as_of_label": "10 Dec 2026",
+  "last_updated": "2026-12-11T10:49:58+10:00",
+  "as_of_label": "11 Dec 2026",
   "feed_label": "refresh: HS_ICP_LIVE, REPLY_LIVE, GA4_LIVE, LINKEDIN_MANUAL",
   "source_status": {
     "hubspot_icp": {
       "status": "fresh",
-      "last_success": "2026-12-10T08:53:57+10:00"
+      "last_success": "2026-12-11T10:49:51+10:00"
     },
     "reply_io": {
       "status": "fresh",
-      "last_success": "2026-12-10T08:53:58+10:00"
+      "last_success": "2026-12-11T10:49:52+10:00"
     },
     "ga4": {
       "status": "fresh",
-      "last_success": "2026-12-10T08:54:02+10:00"
+      "last_success": "2026-12-11T10:49:55+10:00"
     },
     "linkedin": {
       "status": "fresh",
-      "last_success": "2026-12-10T08:54:05+10:00"
+      "last_success": "2026-12-11T10:49:58+10:00"
     }
   },
   "icp": {
@@ -152,8 +152,8 @@
       "finished": 0,
       "connected": 0,
       "connections_sent": 341,
-      "connection_requests_accepted": 78,
-      "connection_rate": 22.87,
+      "connection_requests_accepted": 79,
+      "connection_rate": 23.17,
       "daily_send_rate": 0.0,
       "runway_days": null
     }
@@ -179,18 +179,18 @@
       "icp_contacts": 6334,
       "connected": 1284,
       "connected_pct_of_icp": 20.3,
-      "pre_existing_connected": 732,
-      "outreach_connected": 552
+      "pre_existing_connected": 731,
+      "outreach_connected": 553
     },
     "track_b": {
       "label": "Outreach conversion (enrolled -> invited -> connected -> intake -> deal)",
       "enrolled": 4772,
       "invited": 2382,
       "invited_pct_of_enrolled": 49.9,
-      "connected_via_outreach": 552,
+      "connected_via_outreach": 553,
       "connected_pct_of_invited": 23.2,
-      "intake": 5,
-      "intake_pct_of_connected": 0.9,
+      "intake": 6,
+      "intake_pct_of_connected": 1.1,
       "deal": 1
     },
     "targets": {
@@ -201,10 +201,10 @@
   "funnel_ext": {
     "icp_contacts": 6334,
     "invites_sent": 2382,
-    "connections_accepted": 552,
+    "connections_accepted": 553,
     "first_connections_total": 1284,
-    "already_connected": 732,
-    "no_li_profile": 3220,
+    "already_connected": 731,
+    "no_li_profile": 3221,
     "added_to_sequence": 4772,
     "first_connections_weekly": [
       {
@@ -317,9 +317,9 @@
       }
     ],
     "uninvited_breakdown": {
-      "already_connected": 732,
+      "already_connected": 731,
       "routed_other_sequence": 1180,
-      "connect_invite_queued": 521,
+      "connect_invite_queued": 522,
       "not_yet_enrolled": 1519
     },
     "no_li_profile_raw": 5
@@ -329,7 +329,7 @@
       {
         "key": "2792549842",
         "label": "\ud83d\udd35 Soft Enquiries",
-        "deals": 13
+        "deals": 18
       },
       {
         "key": "2792549843",
@@ -344,7 +344,7 @@
       {
         "key": "2792549845",
         "label": "\ud83d\udfe0 Passed Baseline - Awaiting Intake Call Booking",
-        "deals": 6
+        "deals": 0
       },
       {
         "key": "2846887383",
@@ -354,12 +354,12 @@
       {
         "key": "2792549846",
         "label": "\ud83d\udfe3 Intake Call Booked",
-        "deals": 3
+        "deals": 2
       },
       {
         "key": "2792549848",
         "label": "\ud83d\udfe7 Intake Call - No Show",
-        "deals": 1
+        "deals": 2
       },
       {
         "key": "2792549849",
@@ -369,7 +369,7 @@
       {
         "key": "2792549847",
         "label": "\ud83d\udfe2 Intake Call Complete \u2014 Decision Pending",
-        "deals": 0
+        "deals": 1
       },
       {
         "key": "2852057567",
@@ -414,12 +414,8 @@
     "setup_note": "GA4 property 536587504, last 7 days (incl. today)",
     "sessions": 101,
     "users": 95,
-    "engaged_pct": 39.6,
+    "engaged_pct": 32.7,
     "daily": [
-      {
-        "date": "2026-12-03",
-        "sessions": 16
-      },
       {
         "date": "2026-12-04",
         "sessions": 10
@@ -442,6 +438,10 @@
       },
       {
         "date": "2026-12-09",
+        "sessions": 16
+      },
+      {
+        "date": "2026-12-10",
         "sessions": 16
       }
     ],
@@ -466,16 +466,16 @@
       ],
       "rows": {
         "accounts": [
-          1092,
+          1093,
           859,
           12,
           641,
-          2109,
+          2108,
           4713
         ],
         "have_ceo": [
-          752,
-          541,
+          753,
+          540,
           8,
           426,
           1213,
@@ -493,8 +493,8 @@
           470,
           295,
           4,
-          186,
-          476,
+          187,
+          475,
           1431
         ],
         "sl_1st": [
@@ -506,11 +506,11 @@
           385
         ],
         "have_either": [
-          915,
-          663,
+          916,
+          662,
           10,
-          516,
-          1516,
+          517,
+          1515,
           3620
         ],
         "either_1st": [
@@ -559,10 +559,10 @@
           743
         ],
         [
-          371,
+          372,
           230,
           5,
-          248,
+          247,
           864,
           1718
         ],
@@ -570,8 +570,8 @@
           194,
           200,
           2,
-          132,
-          488,
+          133,
+          487,
           1016
         ],
         [
@@ -591,11 +591,11 @@
           287
         ],
         [
-          1092,
+          1093,
           859,
           12,
           641,
-          2109,
+          2108,
           4713
         ]
       ]
@@ -1450,7 +1450,7 @@
         },
         {
           "label": "Other CRM",
-          "cesl_pct": 80,
+          "cesl_pct": 81,
           "fields": [
             100,
             100,
