@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-12T10:57:26+10:00",
-  "as_of_label": "12 Dec 2026",
+  "last_updated": "2026-12-13T09:29:28+10:00",
+  "as_of_label": "13 Dec 2026",
   "feed_label": "refresh: HS_ICP_LIVE, REPLY_LIVE, GA4_LIVE, LINKEDIN_MANUAL",
   "source_status": {
     "hubspot_icp": {
       "status": "fresh",
-      "last_success": "2026-12-12T10:57:18+10:00"
+      "last_success": "2026-12-13T09:29:21+10:00"
     },
     "reply_io": {
       "status": "fresh",
-      "last_success": "2026-12-12T10:57:20+10:00"
+      "last_success": "2026-12-13T09:29:22+10:00"
     },
     "ga4": {
       "status": "fresh",
-      "last_success": "2026-12-12T10:57:23+10:00"
+      "last_success": "2026-12-13T09:29:26+10:00"
     },
     "linkedin": {
       "status": "fresh",
-      "last_success": "2026-12-12T10:57:25+10:00"
+      "last_success": "2026-12-13T09:29:28+10:00"
     }
   },
   "icp": {
@@ -34,8 +34,8 @@
       "ceo_1st": 831,
       "ceo_1st_pct": 20.4,
       "cro_contacts": 2259,
-      "cro_1st": 457,
-      "cro_1st_pct": 20.2
+      "cro_1st": 458,
+      "cro_1st_pct": 20.3
     },
     "hubspot": {
       "total": 1901,
@@ -50,8 +50,8 @@
       "ceo_1st": 417,
       "ceo_1st_pct": 23.1,
       "cro_contacts": 1238,
-      "cro_1st": 289,
-      "cro_1st_pct": 23.3
+      "cro_1st": 290,
+      "cro_1st_pct": 23.4
     },
     "non_hubspot": {
       "total": 2812,
@@ -172,14 +172,14 @@
     "enrolled_pct_of_icp": 75.3,
     "invite_sent": 2382,
     "invite_sent_pct_of_enrolled": 49.9,
-    "connected": 1288,
+    "connected": 1289,
     "connected_pct_of_invited": 54.1,
     "track_a": {
       "label": "Coverage (ICP contacts -> connected, incl. pre-existing)",
       "icp_contacts": 6334,
-      "connected": 1288,
-      "connected_pct_of_icp": 20.3,
-      "pre_existing_connected": 733,
+      "connected": 1289,
+      "connected_pct_of_icp": 20.4,
+      "pre_existing_connected": 734,
       "outreach_connected": 555
     },
     "track_b": {
@@ -202,9 +202,9 @@
     "icp_contacts": 6334,
     "invites_sent": 2382,
     "connections_accepted": 555,
-    "first_connections_total": 1288,
-    "already_connected": 733,
-    "no_li_profile": 3219,
+    "first_connections_total": 1289,
+    "already_connected": 734,
+    "no_li_profile": 3218,
     "added_to_sequence": 4772,
     "first_connections_weekly": [
       {
@@ -313,13 +313,13 @@
       },
       {
         "w": "2026-12-07",
-        "v": 1288
+        "v": 1289
       }
     ],
     "uninvited_breakdown": {
-      "already_connected": 733,
+      "already_connected": 734,
       "routed_other_sequence": 1180,
-      "connect_invite_queued": 522,
+      "connect_invite_queued": 521,
       "not_yet_enrolled": 1517
     },
     "no_li_profile_raw": 5
@@ -412,14 +412,10 @@
   "ga4": {
     "status": "live",
     "setup_note": "GA4 property 536587504, last 7 days (incl. today)",
-    "sessions": 103,
-    "users": 97,
-    "engaged_pct": 31.1,
+    "sessions": 101,
+    "users": 95,
+    "engaged_pct": 29.7,
     "daily": [
-      {
-        "date": "2026-12-05",
-        "sessions": 11
-      },
       {
         "date": "2026-12-06",
         "sessions": 13
@@ -443,6 +439,10 @@
       {
         "date": "2026-12-11",
         "sessions": 12
+      },
+      {
+        "date": "2026-12-12",
+        "sessions": 9
       }
     ],
     "intake": 0,
@@ -466,60 +466,60 @@
       ],
       "rows": {
         "accounts": [
-          1094,
-          859,
+          1096,
+          858,
           12,
-          641,
-          2107,
+          642,
+          2105,
           4713
         ],
         "have_ceo": [
-          754,
-          539,
+          756,
+          538,
           8,
-          426,
-          1213,
+          427,
+          1211,
           2940
         ],
         "ceo_1st": [
-          214,
+          215,
           153,
           1,
           103,
-          270,
+          269,
           741
         ],
         "have_sl": [
           470,
-          295,
+          294,
           4,
-          187,
+          188,
           475,
           1431
         ],
         "sl_1st": [
-          127,
-          118,
+          129,
+          117,
           2,
           42,
           99,
-          388
+          389
         ],
         "have_either": [
-          917,
-          661,
+          919,
+          660,
           10,
-          517,
-          1515,
+          518,
+          1513,
           3620
         ],
         "either_1st": [
-          290,
-          237,
+          293,
+          236,
           2,
           134,
-          352,
-          1015
+          351,
+          1016
         ]
       }
     },
@@ -554,16 +554,16 @@
           207,
           79,
           1,
-          98,
-          358,
+          99,
+          357,
           743
         ],
         [
-          372,
-          231,
+          374,
+          230,
           5,
           247,
-          863,
+          862,
           1718
         ],
         [
@@ -591,11 +591,11 @@
           287
         ],
         [
-          1094,
-          859,
+          1096,
+          858,
           12,
-          641,
-          2107,
+          642,
+          2105,
           4713
         ]
       ]
@@ -814,7 +814,7 @@
           162,
           52,
           34,
-          24,
+          25,
           8,
           10,
           9,
@@ -823,7 +823,7 @@
           4,
           6,
           60,
-          388
+          389
         ],
         "have_either": [
           849,
@@ -844,7 +844,7 @@
           340,
           168,
           59,
-          57,
+          58,
           46,
           22,
           50,
@@ -853,7 +853,7 @@
           17,
           21,
           176,
-          1015
+          1016
         ]
       }
     },
@@ -938,7 +938,7 @@
           122,
           22,
           10,
-          16,
+          17,
           2,
           4,
           4,
@@ -947,7 +947,7 @@
           2,
           4,
           39,
-          238
+          239
         ],
         "have_either": [
           493,
@@ -968,7 +968,7 @@
           231,
           59,
           14,
-          29,
+          30,
           11,
           8,
           25,
@@ -977,7 +977,7 @@
           13,
           10,
           94,
-          525
+          526
         ]
       }
     },
@@ -1031,11 +1031,11 @@
         "sl_1st": [
           18,
           40,
-          114,
+          115,
           118,
           64,
           34,
-          388
+          389
         ],
         "have_either": [
           300,
@@ -1049,11 +1049,11 @@
         "either_1st": [
           75,
           142,
-          342,
+          343,
           253,
           125,
           78,
-          1015
+          1016
         ]
       }
     },
@@ -1107,11 +1107,11 @@
         "sl_1st": [
           15,
           25,
-          78,
+          79,
           66,
           35,
           19,
-          238
+          239
         ],
         "have_either": [
           239,
@@ -1125,11 +1125,11 @@
         "either_1st": [
           57,
           81,
-          182,
+          183,
           117,
           55,
           33,
-          525
+          526
         ]
       }
     },
@@ -1166,10 +1166,10 @@
           1431
         ],
         "sl_1st": [
-          232,
+          233,
           98,
           58,
-          388
+          389
         ],
         "have_either": [
           2129,
@@ -1178,10 +1178,10 @@
           3620
         ],
         "either_1st": [
-          595,
+          596,
           203,
           217,
-          1015
+          1016
         ]
       }
     }
@@ -1387,7 +1387,7 @@
             99,
             38,
             98,
-            46
+            47
           ]
         },
         {
