@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-11T10:49:58+10:00",
-  "as_of_label": "11 Dec 2026",
+  "last_updated": "2026-12-12T10:57:26+10:00",
+  "as_of_label": "12 Dec 2026",
   "feed_label": "refresh: HS_ICP_LIVE, REPLY_LIVE, GA4_LIVE, LINKEDIN_MANUAL",
   "source_status": {
     "hubspot_icp": {
       "status": "fresh",
-      "last_success": "2026-12-11T10:49:51+10:00"
+      "last_success": "2026-12-12T10:57:18+10:00"
     },
     "reply_io": {
       "status": "fresh",
-      "last_success": "2026-12-11T10:49:52+10:00"
+      "last_success": "2026-12-12T10:57:20+10:00"
     },
     "ga4": {
       "status": "fresh",
-      "last_success": "2026-12-11T10:49:55+10:00"
+      "last_success": "2026-12-12T10:57:23+10:00"
     },
     "linkedin": {
       "status": "fresh",
-      "last_success": "2026-12-11T10:49:58+10:00"
+      "last_success": "2026-12-12T10:57:25+10:00"
     }
   },
   "icp": {
@@ -31,11 +31,11 @@
       "high_value_20p": 828,
       "high_value_pct": 17.6,
       "ceo_contacts": 4075,
-      "ceo_1st": 830,
+      "ceo_1st": 831,
       "ceo_1st_pct": 20.4,
       "cro_contacts": 2259,
-      "cro_1st": 454,
-      "cro_1st_pct": 20.1
+      "cro_1st": 457,
+      "cro_1st_pct": 20.2
     },
     "hubspot": {
       "total": 1901,
@@ -47,10 +47,10 @@
       "hv_20_49": 183,
       "hv_50p": 89,
       "ceo_contacts": 1802,
-      "ceo_1st": 416,
+      "ceo_1st": 417,
       "ceo_1st_pct": 23.1,
       "cro_contacts": 1238,
-      "cro_1st": 288,
+      "cro_1st": 289,
       "cro_1st_pct": 23.3
     },
     "non_hubspot": {
@@ -66,8 +66,8 @@
       "ceo_1st": 414,
       "ceo_1st_pct": 18.2,
       "cro_contacts": 1021,
-      "cro_1st": 166,
-      "cro_1st_pct": 16.3
+      "cro_1st": 168,
+      "cro_1st_pct": 16.5
     }
   },
   "bands": {
@@ -122,8 +122,8 @@
       "finished": 0,
       "connected": 0,
       "connections_sent": 343,
-      "connection_requests_accepted": 120,
-      "connection_rate": 34.99,
+      "connection_requests_accepted": 121,
+      "connection_rate": 35.28,
       "daily_send_rate": 0.0,
       "runway_days": null
     },
@@ -152,8 +152,8 @@
       "finished": 0,
       "connected": 0,
       "connections_sent": 341,
-      "connection_requests_accepted": 79,
-      "connection_rate": 23.17,
+      "connection_requests_accepted": 80,
+      "connection_rate": 23.46,
       "daily_send_rate": 0.0,
       "runway_days": null
     }
@@ -172,23 +172,23 @@
     "enrolled_pct_of_icp": 75.3,
     "invite_sent": 2382,
     "invite_sent_pct_of_enrolled": 49.9,
-    "connected": 1284,
-    "connected_pct_of_invited": 53.9,
+    "connected": 1288,
+    "connected_pct_of_invited": 54.1,
     "track_a": {
       "label": "Coverage (ICP contacts -> connected, incl. pre-existing)",
       "icp_contacts": 6334,
-      "connected": 1284,
+      "connected": 1288,
       "connected_pct_of_icp": 20.3,
-      "pre_existing_connected": 731,
-      "outreach_connected": 553
+      "pre_existing_connected": 733,
+      "outreach_connected": 555
     },
     "track_b": {
       "label": "Outreach conversion (enrolled -> invited -> connected -> intake -> deal)",
       "enrolled": 4772,
       "invited": 2382,
       "invited_pct_of_enrolled": 49.9,
-      "connected_via_outreach": 553,
-      "connected_pct_of_invited": 23.2,
+      "connected_via_outreach": 555,
+      "connected_pct_of_invited": 23.3,
       "intake": 6,
       "intake_pct_of_connected": 1.1,
       "deal": 1
@@ -201,10 +201,10 @@
   "funnel_ext": {
     "icp_contacts": 6334,
     "invites_sent": 2382,
-    "connections_accepted": 553,
-    "first_connections_total": 1284,
-    "already_connected": 731,
-    "no_li_profile": 3221,
+    "connections_accepted": 555,
+    "first_connections_total": 1288,
+    "already_connected": 733,
+    "no_li_profile": 3219,
     "added_to_sequence": 4772,
     "first_connections_weekly": [
       {
@@ -313,14 +313,14 @@
       },
       {
         "w": "2026-12-07",
-        "v": 1284
+        "v": 1288
       }
     ],
     "uninvited_breakdown": {
-      "already_connected": 731,
+      "already_connected": 733,
       "routed_other_sequence": 1180,
       "connect_invite_queued": 522,
-      "not_yet_enrolled": 1519
+      "not_yet_enrolled": 1517
     },
     "no_li_profile_raw": 5
   },
@@ -412,14 +412,10 @@
   "ga4": {
     "status": "live",
     "setup_note": "GA4 property 536587504, last 7 days (incl. today)",
-    "sessions": 101,
-    "users": 95,
-    "engaged_pct": 32.7,
+    "sessions": 103,
+    "users": 97,
+    "engaged_pct": 31.1,
     "daily": [
-      {
-        "date": "2026-12-04",
-        "sessions": 10
-      },
       {
         "date": "2026-12-05",
         "sessions": 11
@@ -443,6 +439,10 @@
       {
         "date": "2026-12-10",
         "sessions": 16
+      },
+      {
+        "date": "2026-12-11",
+        "sessions": 12
       }
     ],
     "intake": 0,
@@ -466,28 +466,28 @@
       ],
       "rows": {
         "accounts": [
-          1093,
+          1094,
           859,
           12,
           641,
-          2108,
+          2107,
           4713
         ],
         "have_ceo": [
-          753,
-          540,
+          754,
+          539,
           8,
           426,
           1213,
           2940
         ],
         "ceo_1st": [
-          213,
+          214,
           153,
           1,
           103,
           270,
-          740
+          741
         ],
         "have_sl": [
           470,
@@ -502,24 +502,24 @@
           118,
           2,
           42,
-          96,
-          385
+          99,
+          388
         ],
         "have_either": [
-          916,
-          662,
+          917,
+          661,
           10,
           517,
           1515,
           3620
         ],
         "either_1st": [
-          289,
+          290,
           237,
           2,
           134,
-          350,
-          1012
+          352,
+          1015
         ]
       }
     },
@@ -560,15 +560,15 @@
         ],
         [
           372,
-          230,
+          231,
           5,
           247,
-          864,
+          863,
           1718
         ],
         [
-          194,
-          200,
+          195,
+          199,
           2,
           133,
           487,
@@ -591,11 +591,11 @@
           287
         ],
         [
-          1093,
+          1094,
           859,
           12,
           641,
-          2108,
+          2107,
           4713
         ]
       ]
@@ -673,12 +673,12 @@
         ],
         [
           211,
-          160,
+          159,
           118,
           117,
           45,
           43,
-          34,
+          35,
           27,
           19,
           24,
@@ -718,12 +718,12 @@
         ],
         [
           1099,
-          656,
+          655,
           476,
           479,
           221,
           218,
-          172,
+          173,
           147,
           128,
           105,
@@ -752,12 +752,12 @@
       "rows": {
         "accounts": [
           1099,
-          656,
+          655,
           476,
           479,
           221,
           218,
-          172,
+          173,
           147,
           128,
           105,
@@ -767,12 +767,12 @@
         ],
         "have_ceo": [
           701,
-          441,
+          440,
           268,
           268,
           143,
           110,
-          122,
+          123,
           102,
           97,
           54,
@@ -782,7 +782,7 @@
         ],
         "ceo_1st": [
           234,
-          130,
+          131,
           28,
           39,
           41,
@@ -793,7 +793,7 @@
           13,
           17,
           135,
-          740
+          741
         ],
         "have_sl": [
           400,
@@ -818,21 +818,21 @@
           8,
           10,
           9,
-          11,
+          12,
           7,
           4,
           6,
-          58,
-          385
+          60,
+          388
         ],
         "have_either": [
           849,
-          499,
+          498,
           387,
           398,
           154,
           134,
-          137,
+          138,
           126,
           103,
           82,
@@ -842,18 +842,18 @@
         ],
         "either_1st": [
           340,
-          167,
+          168,
           59,
           57,
           46,
           22,
           50,
-          30,
+          31,
           28,
           17,
           21,
-          175,
-          1012
+          176,
+          1015
         ]
       }
     },
@@ -876,12 +876,12 @@
       "rows": {
         "accounts": [
           579,
-          216,
+          215,
           87,
           171,
           49,
           49,
-          76,
+          77,
           41,
           81,
           86,
@@ -891,12 +891,12 @@
         ],
         "have_ceo": [
           416,
-          151,
+          150,
           49,
           96,
           39,
           30,
-          56,
+          57,
           29,
           61,
           43,
@@ -906,7 +906,7 @@
         ],
         "ceo_1st": [
           151,
-          45,
+          46,
           4,
           18,
           11,
@@ -917,7 +917,7 @@
           11,
           8,
           70,
-          369
+          370
         ],
         "have_sl": [
           264,
@@ -946,17 +946,17 @@
           7,
           2,
           4,
-          38,
-          237
+          39,
+          238
         ],
         "have_either": [
           493,
-          169,
+          168,
           72,
           136,
           41,
           37,
-          63,
+          64,
           37,
           67,
           69,
@@ -966,7 +966,7 @@
         ],
         "either_1st": [
           231,
-          58,
+          59,
           14,
           29,
           11,
@@ -977,7 +977,7 @@
           13,
           10,
           94,
-          524
+          525
         ]
       }
     },
@@ -1011,13 +1011,13 @@
           2940
         ],
         "ceo_1st": [
-          61,
+          62,
           112,
           260,
           169,
           88,
           50,
-          740
+          741
         ],
         "have_sl": [
           100,
@@ -1031,11 +1031,11 @@
         "sl_1st": [
           18,
           40,
-          112,
-          117,
+          114,
+          118,
           64,
           34,
-          385
+          388
         ],
         "have_either": [
           300,
@@ -1047,13 +1047,13 @@
           3620
         ],
         "either_1st": [
-          74,
+          75,
           142,
-          341,
-          252,
+          342,
+          253,
           125,
           78,
-          1012
+          1015
         ]
       }
     },
@@ -1087,13 +1087,13 @@
           1276
         ],
         "ceo_1st": [
-          46,
+          47,
           63,
           129,
           73,
           38,
           20,
-          369
+          370
         ],
         "have_sl": [
           84,
@@ -1107,11 +1107,11 @@
         "sl_1st": [
           15,
           25,
-          77,
+          78,
           66,
           35,
           19,
-          237
+          238
         ],
         "have_either": [
           239,
@@ -1123,13 +1123,13 @@
           1554
         ],
         "either_1st": [
-          56,
+          57,
           81,
           182,
           117,
           55,
           33,
-          524
+          525
         ]
       }
     },
@@ -1156,8 +1156,8 @@
         "ceo_1st": [
           429,
           138,
-          173,
-          740
+          174,
+          741
         ],
         "have_sl": [
           848,
@@ -1166,10 +1166,10 @@
           1431
         ],
         "sl_1st": [
-          229,
+          232,
           98,
           58,
-          385
+          388
         ],
         "have_either": [
           2129,
@@ -1178,10 +1178,10 @@
           3620
         ],
         "either_1st": [
-          593,
+          595,
           203,
-          216,
-          1012
+          217,
+          1015
         ]
       }
     }
